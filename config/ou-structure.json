@@ -1,1 +1,44 @@
+{
+  "RootOU": "Corp",
+  "Departments": [
+    "IT",
+    "HR",
+    "Finance",
+    "Operations",
+    "Sales"
+  ],
+  "SystemOUs": [
+    "Workstations",
+    "Servers",
+    "ServiceAccounts",
+    "DisabledUsers"
+  ],
+  "AdminGroups": [
+    {
+      "Name": "GG_IT_Admins",
+      "Description": "IT Administrators Group",
+      "OU": "IT"
+    },
+    {
+      "Name": "GG_Helpdesk",
+      "Description": "Tier 1/2 Support Desk",
+      "OU": "IT"
+    },
+    {
+      "Name": "GG_HR_Staff",
+      "Description": "Human Resources Department",
+      "OU": "HR"
+    },
+    {
+      "Name": "GG_Finance_Staff",
+      "Description": "Finance & Accounting Department",
+      "OU": "Finance"
+    },
+    {
+      "Name": "GG_Server_Ops",
+      "Description": "Server Infrastructure Operators",
+      "OU": "IT"
+    }
+  ]
+}
 
