@@ -1,1 +1,7 @@
+FirstName,LastName,Department,JobTitle,SecurityGroup
+Erik,Lindqvist,IT,System Administrator,GG_IT_Admins
+Sara,Bergstrom,IT,Support Engineer,GG_Helpdesk
+Johan,Andersson,HR,HR Specialist,GG_HR_Staff
+Anna,Svensson,Finance,Financial Analyst,GG_Finance_Staff
+Karim,Hassan,IT,Infrastructure Engineer,GG_Server_Ops
 
